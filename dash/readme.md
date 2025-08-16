@@ -20,13 +20,13 @@ datos importantes de forma rápida.
 ##  Capturas de pantalla
 
 - Vista en **escritorio**  
-  ![Vista en escritorio](escritorio.jpg)
+  ![Vista en escritorio](imagenes/escritorio.jpg)
 
 - Vista en **tablet**  
-  ![Vista en tablet](tablet.jpg)
+  ![Vista en tablet](imagenes/tablet.jpg)
 
 - Vista en **celular**  
-  ![Vista en celular](celular.jpg)
+  ![Vista en celular](imagenes/celular.jpg)
 
 
 ##  Decisiones de diseño y accesibilidad

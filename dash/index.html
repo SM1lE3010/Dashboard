@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Administrativo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="grid-container">
+
+        <!-- Barra lateral -->
+        <aside class="sidebar" role="navigation" id="sidebar">
+            <h2>Mi Dashboard</h2>
+            <nav>
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Ventas</a></li>
+                    <li><a href="#">Inventario</a></li>
+                    <li><a href="#">Usuarios</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Encabezado -->
+        <header class="header">
+            <!-- Botón menú para móvil -->
+            <button id="menu-btn" aria-label="Abrir menú">
+                ☰
+            </button>
+            <h1>Panel de Control</h1>
+        </header>
+
+        <!-- Área principal -->
+        <main class="main-content" role="main">
+
+            <!-- Tarjetas de resumen -->
+            <section class="cards">
+                <div class="card">💰 Ventas: $18,250</div>
+                <div class="card">👥 Usuarios: 350</div>
+                <div class="card">📦 Pedidos pendientes: 27</div>
+            </section>
+
+            <!-- Tabla de datos -->
+            <section class="table-section">
+                <h2>Últimos pedidos</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Cliente</th>
+                            <th>Fecha</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#100</td>
+                            <td>Paula Zabogal</td>
+                            <td>02/06/2025</td>
+                            <td>$320</td>
+                        </tr>
+                        <tr>
+                            <td>#101</td>
+                            <td>Santiago Ruiz</td>
+                            <td>14/11/2024</td>
+                            <td>$150</td>
+                        </tr>
+                        <tr>
+                            <td>#102</td>
+                            <td>Jeimy Lozada</td>
+                            <td>13/08/2025</td>
+                            <td>$580</td>
+                        </tr>
+                        <tr>
+                            <td>#103</td>
+                            <td>Jose Luis</td>
+                            <td>30/04/2025</td>
+                            <td>$240</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+        </main>
+
+        <!-- Pie de página -->
+        <footer class="footer">
+            <p>&copy; 2025 - Desarrollado por Tomás Cuervo Plata</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const menuBtn = document.getElementById("menu-btn");
+        const sidebar = document.getElementById("sidebar");
+
+        menuBtn.addEventListener("click", () => {
+            sidebar.classList.toggle("sidebar-open");
+        });
+    </script>
+</body>
+
+</html>
